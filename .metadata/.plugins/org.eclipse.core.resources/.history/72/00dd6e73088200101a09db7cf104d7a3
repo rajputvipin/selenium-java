@@ -1,0 +1,23 @@
+package day2;
+
+import org.openqa.selenium.chrome.ChromeDriver;
+
+
+/*
+  Test Case 
+  ---------
+  1) Launch browser(chrome)
+  2) Open url https://demo.opencart.com/
+  3) Validate title should be "Your Store"
+  4) Close browser
+ */
+public class FirstTestCase {
+	
+	public static void main(String[] args) {
+		// Creating test script for above test case
+		//Steps:
+		//1) Launch browser (chrome)
+		// For Chrome browser we need to call ChromeDriver class and create its object here
+		ChromeDriver driver = new ChromeDriver();
+	}
+}

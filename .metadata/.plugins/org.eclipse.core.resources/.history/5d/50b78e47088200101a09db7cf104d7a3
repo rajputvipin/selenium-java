@@ -1,0 +1,8 @@
+package day2;
+
+public class FirstTestCase {
+	
+	public static void main(String[] args) {
+		System.out.print("Hello Vipin");
+	}
+}

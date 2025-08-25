@@ -1,0 +1,32 @@
+//URL https://demo.nopcommerce.com/
+//Validate in chrome browser that title should be "nopCommerce demo store"
+
+package day2;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class SecondTestCase {
+	public static void main(String[] args) {
+		//Step 1
+		WebDriver driver = new ChromeDriver();
+		
+		//Step 2
+		driver.get("https://demo.nopcommerce.com/");
+		
+		//Step 3
+		String actual_title = driver.getTitle();
+		
+		//Step 4
+		if(actual_title.equals("nopCommerce demo store. Home page title")) {
+			System.out.println("Test Passed");
+		}
+		else {
+			System.out.println("Test Failed");
+		}
+		
+		//Step 5
+		driver.quit();
+		
+		
+	}
+}
